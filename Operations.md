@@ -2,9 +2,9 @@
 
 # XQBit — Operations
 
-## Run qbittorrent-cleanup
+## Usage
 
-Configuration via flags or environment variables (prefix `QBT_`):
+Configuration via flags or environment variables with the `QBT_` prefix:
 
 | Flag          | Env            |
 | ------------- | -------------- |

@@ -11,6 +11,5 @@ Go module with vendored dependencies.
   errored torrents by talking to the qBittorrent WebUI API
 - `skaffold.yaml` — container image build
 - `flake.nix` — devenv shell
-- `.github/workflows/` — cleanup, integration, nix, release,
-  skaffold, triage, update automations
+- `.github/workflows/` — integration, nix, release, skaffold
 - `vendor/` — vendored Go dependencies such as fsnotify

@@ -1,17 +1,12 @@
-<!-- owner: Automata | zone: technical | purpose: xqbit operations: configuring and running qbittorrent-cleanup, building the image -->
+<!-- owner: Automata | zone: technical | purpose: xqbit operations: running qbittorrent-cleanup and building the image -->
 
 # XQBit — Operations
 
-## Usage
+The canonical doc is
+[`docs/qbittorrent-cleanup.md`](https://github.com/shikanime-labs/xqbit/blob/main/docs/qbittorrent-cleanup.md)
+— jobs, the full flag/env table, the WebUI endpoints, and exit behaviour.
 
-Configuration via flags or environment variables with the `QBT_` prefix:
-
-| Flag          | Env            |
-| ------------- | -------------- |
-| `--url`       | `QBT_URL`      |
-| `--user`      | `QBT_USER`     |
-| `--password`  | `QBT_PASSWORD` |
-| `--timeout`   | `QBT_TIMEOUT`  |
+## Quick start
 
 ```bash
 go run ./cmd/qbittorrent-cleanup \
@@ -19,6 +14,10 @@ go run ./cmd/qbittorrent-cleanup \
     --user alice \
     --password '...'
 ```
+
+Flags also read from the environment with the `QBT_` prefix (`QBT_URL`,
+`QBT_USER`, `QBT_PASSWORD`, `QBT_TIMEOUT`, `QBT_JOB`). Use `--job` to scope a
+run to one job.
 
 ## Build
 

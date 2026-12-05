@@ -16,8 +16,9 @@ go run ./cmd/qbittorrent-cleanup \
 ```
 
 Flags also read from the environment with the `QBT_` prefix (`QBT_URL`,
-`QBT_USER`, `QBT_PASSWORD`, `QBT_TIMEOUT`, `QBT_JOB`). Use `--job` to scope a
-run to one job.
+`QBT_USER`, `QBT_PASSWORD`, `QBT_TIMEOUT`, `QBT_JOB`). `--job` is repeatable
+and scopes a run to the named jobs; `QBT_JOB` takes whitespace-separated
+names (commas are not split).
 
 ## Build
 
